@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment Variables
+.env
+.env.local
+
+# Backend / Python (Legacy/Cleanup)
+backend/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+.cursor/
+
+# Extension Builds
+*.zip
+*.crx
+
