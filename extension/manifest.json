@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "LLM Guard - DLP Extension",
+  "name": "LLM Firewall - DLP Extension",
   "version": "1.0.0",
   "description": "Data Loss Prevention (DLP) layer for AI chat interfaces. Masks sensitive data (PII).",
   
@@ -16,7 +16,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "LLM Security Guard",
+    "default_title": "LLM Firewall",
     "default_icon": {
       "16": "icons/logo16.png",
       "48": "icons/logo48.jpeg",
