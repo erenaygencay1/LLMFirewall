@@ -3,8 +3,6 @@
 
 import { DEFAULT_RULES } from './config/default_rules.js';
 
-const ALARM_CLEAR_LOGS = "clear_old_logs";
-
 // --- 1. Initialization ---
 
 chrome.runtime.onInstalled.addListener(async () => {
@@ -31,9 +29,6 @@ chrome.runtime.onInstalled.addListener(async () => {
   if (!storage.auditLogs) {
     await chrome.storage.local.set({ auditLogs: [] });
   }
-
-  // Setup alarm to clear old logs (e.g., older than 7 days) every 24 hours
-  chrome.alarms.create(ALARM_CLEAR_LOGS, { periodInMinutes: 1440 });
 });
 
 // --- 2. Message Handling ---
@@ -93,10 +88,4 @@ function broadcastConfigChange() {
 }
 
 // --- 4. Maintenance ---
-
-chrome.alarms.onAlarm.addListener((alarm) => {
-    if (alarm.name === ALARM_CLEAR_LOGS) {
-        // Optional: Implement log cleanup logic here
-        console.log("LLM Guard: Maintenance alarm triggered.");
-    }
-});
+// (No alarms needed for now, log rotation happens on write)

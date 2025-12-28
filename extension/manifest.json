@@ -6,8 +6,7 @@
   
   "permissions": [
     "storage",
-    "scripting",
-    "alarms"
+    "scripting"
   ],
   "host_permissions": [
     "*://chatgpt.com/*",

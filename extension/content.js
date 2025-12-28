@@ -206,6 +206,10 @@
           setValue(target, maskedText);
 
           // Restore cursor position
+          // Force a slight delay to ensure DOM update is processed
+          setTimeout(() => {
+              setCursorPosition(target, cursorPosition);
+          }, 0);
 
           console.log(`LLM Guard: Sensitive data masked! (${matchedRule.name})`);
           
